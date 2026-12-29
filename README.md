@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**satishshinde0119/satishshinde0119** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Satish Shinde 👋
 
-Here are some ideas to get you started:
+🎓 Third-Year BSc Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Scientist interested in Python,
+Data Science, Artificial Intelligence and Machine Learning.
+
+### 🌱 Currently Learning
+- Python Programming
+- Python Automation
+- Data Science & Data Analytics
+- Machine Learning
+- Artificial Intelligence
+
+### 💻 Areas of Interest
+- Data Science
+- AI & Machine Learning
+- Python Development
+
+### 🎯 My Goals
+- Strengthen my programming fundamentals.
+- Build practical projects.
+- Improve my problem-solving skills.
+- Gain industry experience through internships.
+
+### 🤝 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/satish-shinde-842a13449/
+- GitHub: https://github.com/satishshinde0119
+
+---
+⭐ Always learning, building and improving!
